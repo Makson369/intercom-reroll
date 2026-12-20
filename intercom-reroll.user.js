@@ -1,11 +1,13 @@
 // ==UserScript==
 // @name         Intercom: 4. Reroll to Global
 // @namespace    http://tampermonkey.net/
-// @version      3.2
+// @version      3.3
 // @description  Кнопка "REROLL ALL" у шапці списку чатів папки (UA / Global team): по черзі реролить усі чати зі списку
 // @author       Dolonin (modified)
 // @match        https://app.intercom.com/*
 // @match        https://app.eu.intercom.com/*
+// @updateURL    https://raw.githubusercontent.com/Makson369/intercom-reroll/main/intercom-reroll.user.js
+// @downloadURL  https://raw.githubusercontent.com/Makson369/intercom-reroll/main/intercom-reroll.user.js
 // @grant        none
 // ==/UserScript==
 
@@ -14,7 +16,7 @@
 
     if (window.top !== window.self) return;
 
-    console.log('[Reroll] Завантажено! Версія 3.2 (повний код)');
+    console.log('[Reroll] Завантажено! Версія 3.3 (повний код)');
 
     // Папки: ID з URL або точна назва в шапці списку чатів -> який воркфлоу запускати
     const FOLDERS = {
