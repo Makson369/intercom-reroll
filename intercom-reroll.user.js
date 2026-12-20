@@ -8,8 +8,6 @@
 // @match        https://app.eu.intercom.com/*
 // @updateURL    https://raw.githubusercontent.com/Makson369/intercom-reroll/main/intercom-reroll.user.js
 // @downloadURL  https://raw.githubusercontent.com/Makson369/intercom-reroll/main/intercom-reroll.user.js
-// @updateURL    https://raw.githubusercontent.com/Makson369/intercom-reroll/main/intercom-reroll.user.js
-// @downloadURL  https://raw.githubusercontent.com/Makson369/intercom-reroll/main/intercom-reroll.user.js
 // @grant        none
 // ==/UserScript==
 
